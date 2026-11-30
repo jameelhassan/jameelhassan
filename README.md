@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-- 🔭 I’m currently working on distilling knowledge from 2D image foundation models for 3D representation learning.
+- 🔭 I am currently working on novel view synthesis and 3D reconstruction from images captured in-the-wild.
 - 📫 Reach me at: jabduls2@jhu.edu
 
 <!--
